@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What monitoring is required for Trial BRCA-221?",
+    "expected_terms": ["CBC", "LFT", "14 days"]
+  },
+  {
+    "question": "How should QTc risk be monitored?",
+    "expected_terms": ["ECG"]
+  }
+]

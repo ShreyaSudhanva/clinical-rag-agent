@@ -1,0 +1,10 @@
+[project]
+name = "clinical-rag-agent"
+version = "0.1.0"
+description = "Auditable multi-agent RAG system for clinical knowledge bases"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
